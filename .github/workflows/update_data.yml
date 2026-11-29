@@ -1,0 +1,55 @@
+# GitHub Actions workflow: runs the pipeline every day and saves any new data
+# back into the repo. GitHub runs this for free on public repos.
+
+name: Update Premier League data           # the name shown in the Actions tab
+
+on:                                        # WHEN it runs
+  schedule:
+    - cron: "17 9 * * *"                   # every day at 09:17 UTC (4:17 or 5:17 am Toronto time).
+                                           # Matches finish late in the UK, so by morning the
+                                           # site has usually updated. GitHub runs scheduled jobs
+                                           # in UTC, and they can start a few minutes late.
+  workflow_dispatch:                       # also adds a "Run workflow" button to run it by hand
+
+permissions:
+  contents: write                          # lets the workflow push commits back to this repo
+
+jobs:
+  update:
+    runs-on: ubuntu-latest                 # a fresh Linux machine that GitHub provides
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4          # downloads this repo onto that machine
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip                       # reuses downloaded packages so later runs are faster
+
+      - name: Install libraries
+        run: pip install -r requirements.txt
+
+      - name: Run tests
+        run: pytest                        # if my table calculation is broken, stop here
+
+      - name: Run the pipeline
+        run: python src/pipeline.py        # fails (red X) only if a quality check fails.
+                                           # A failed download just uses the last saved CSV.
+        env:
+          # The scorers API key comes from an encrypted GitHub Secret, so it's
+          # never written in the code. If the secret isn't set, the pipeline
+          # still runs and just skips the scorers.
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+
+      - name: Save new data to the repo (only if something changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw data/clean data/premier_league.db outputs
+          if git diff --staged --quiet; then
+            echo "No new matches today, nothing to commit."
+          else
+            git commit -m "Data update $(date -u +%Y-%m-%d)"
+            git push
+          fi

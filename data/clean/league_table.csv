@@ -1,0 +1,21 @@
+position,team,played,won,drawn,lost,goals_for,goals_against,goal_difference,points
+1,Arsenal,11,9,1,1,17,7,10,28
+2,Brighton,11,7,1,3,26,9,17,22
+3,Man City,11,7,1,3,22,14,8,22
+4,Liverpool,11,6,3,2,18,10,8,21
+5,Bournemouth,11,5,3,3,18,14,4,18
+6,Brentford,11,4,5,2,20,11,9,17
+7,Leeds,11,4,5,2,14,9,5,17
+8,Chelsea,11,5,1,5,20,20,0,16
+9,Everton,11,4,4,3,12,14,-2,16
+10,Tottenham,11,4,3,4,12,11,1,15
+11,Hull,11,3,5,3,13,11,2,14
+12,Aston Villa,11,3,5,3,14,17,-3,14
+13,Newcastle,11,3,4,4,15,18,-3,13
+14,Coventry,11,4,0,7,13,21,-8,12
+15,Fulham,11,2,5,4,11,13,-2,11
+16,Ipswich,11,3,2,6,15,22,-7,11
+17,Nott'm Forest,11,2,3,6,9,15,-6,9
+18,Sunderland,11,2,3,6,8,17,-9,9
+19,Man United,11,1,5,5,14,23,-9,8
+20,Crystal Palace,11,2,1,8,12,27,-15,7
