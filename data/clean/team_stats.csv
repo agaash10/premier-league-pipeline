@@ -1,21 +1,21 @@
 team,played,goals_for,goals_against,clean_sheets,goals_per_game,conceded_per_game
-Brighton,11,26,9,7,2.36,0.82
-Man City,11,22,14,3,2.0,1.27
-Brentford,11,20,11,4,1.82,1.0
-Chelsea,11,20,20,2,1.82,1.82
-Bournemouth,11,18,14,4,1.64,1.27
-Liverpool,11,18,10,5,1.64,0.91
-Arsenal,11,17,7,7,1.55,0.64
-Newcastle,11,15,18,2,1.36,1.64
-Ipswich,11,15,22,0,1.36,2.0
-Leeds,11,14,9,4,1.27,0.82
-Man United,11,14,23,0,1.27,2.09
-Aston Villa,11,14,17,3,1.27,1.55
-Hull,11,13,11,4,1.18,1.0
-Coventry,11,13,21,1,1.18,1.91
-Everton,11,12,14,4,1.09,1.27
-Crystal Palace,11,12,27,1,1.09,2.45
-Tottenham,11,12,11,5,1.09,1.0
-Fulham,11,11,13,3,1.0,1.18
-Nott'm Forest,11,9,15,1,0.82,1.36
-Sunderland,11,8,17,4,0.73,1.55
+Brighton,12,26,10,7,2.17,0.83
+Brentford,12,24,11,5,2.0,0.92
+Man City,12,24,16,3,2.0,1.33
+Chelsea,12,22,23,2,1.83,1.92
+Bournemouth,12,20,15,4,1.67,1.25
+Arsenal,12,19,9,7,1.58,0.75
+Liverpool,12,19,11,5,1.58,0.92
+Ipswich,12,17,24,0,1.42,2.0
+Leeds,12,17,9,5,1.42,0.75
+Aston Villa,12,16,19,3,1.33,1.58
+Newcastle,12,16,18,3,1.33,1.5
+Hull,12,16,13,4,1.33,1.08
+Man United,12,14,27,0,1.17,2.25
+Tottenham,12,14,11,6,1.17,0.92
+Crystal Palace,12,14,30,1,1.17,2.5
+Coventry,12,13,24,1,1.08,2.0
+Everton,12,13,15,4,1.08,1.25
+Fulham,12,12,15,3,1.0,1.25
+Nott'm Forest,12,12,17,1,1.0,1.42
+Sunderland,12,8,19,4,0.67,1.58

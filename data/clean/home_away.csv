@@ -1,21 +1,21 @@
 team,away_played,home_played,away_points,home_points,away_goals_for,home_goals_for,away_goals_against,home_goals_against
-Arsenal,6,5,13,15,7,10,5,2
-Aston Villa,5,6,8,6,8,6,10,7
-Bournemouth,5,6,7,11,9,9,10,4
-Brentford,5,6,4,13,6,14,8,3
-Brighton,6,5,9,13,11,15,8,1
-Chelsea,5,6,6,10,6,14,8,12
-Coventry,5,6,3,9,3,10,10,11
-Crystal Palace,6,5,4,3,5,7,14,13
-Everton,6,5,6,10,4,8,9,5
-Fulham,6,5,6,5,4,7,5,8
-Hull,5,6,4,10,4,9,6,5
-Ipswich,6,5,4,7,9,6,15,7
-Leeds,6,5,8,9,7,7,6,3
-Liverpool,5,6,13,8,10,8,4,6
-Man City,5,6,9,13,10,12,6,8
-Man United,6,5,3,5,4,10,12,11
-Newcastle,5,6,7,6,7,8,9,9
-Nott'm Forest,6,5,5,4,6,3,11,4
-Sunderland,6,5,2,7,6,2,13,4
-Tottenham,5,6,5,10,3,9,5,6
+Arsenal,6,6,13,16,7,12,5,4
+Aston Villa,6,6,9,6,10,6,12,7
+Bournemouth,6,6,10,11,11,9,11,4
+Brentford,6,6,7,13,10,14,8,3
+Brighton,6,6,9,13,11,15,8,2
+Chelsea,6,6,6,10,8,14,11,12
+Coventry,6,6,3,9,3,10,13,11
+Crystal Palace,6,6,4,3,5,9,14,16
+Everton,6,6,6,11,4,9,9,6
+Fulham,6,6,6,5,4,8,5,10
+Hull,6,6,7,10,7,9,8,5
+Ipswich,6,6,4,8,9,8,15,9
+Leeds,6,6,8,12,7,10,6,3
+Liverpool,6,6,14,8,11,8,5,6
+Man City,6,6,10,13,12,12,8,8
+Man United,6,6,3,5,4,10,12,15
+Newcastle,6,6,10,6,8,8,9,9
+Nott'm Forest,6,6,5,7,6,6,11,6
+Sunderland,6,6,2,7,6,2,13,6
+Tottenham,6,6,8,10,5,9,5,6

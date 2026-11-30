@@ -1,41 +1,41 @@
 # Premier League 2026/27: latest summary
 
-Data up to **2026-11-23** (110 matches played). Generated automatically by the pipeline. The table is calculated from the match results.
+Data up to **2026-11-29** (120 matches played). Generated automatically by the pipeline. The table is calculated from the match results.
 
 ## League table
 
 | POS | TEAM | P | W | D | L | GF | GA | GD | PTS | FORM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Arsenal | 11 | 9 | 1 | 1 | 17 | 7 | 10 | 28 | WWWWD |
-| 2 | Brighton | 11 | 7 | 1 | 3 | 26 | 9 | 17 | 22 | WLWWL |
-| 3 | Man City | 11 | 7 | 1 | 3 | 22 | 14 | 8 | 22 | WLLLD |
-| 4 | Liverpool | 11 | 6 | 3 | 2 | 18 | 10 | 8 | 21 | WWLWW |
-| 5 | Bournemouth | 11 | 5 | 3 | 3 | 18 | 14 | 4 | 18 | WWWWW |
-| 6 | Brentford | 11 | 4 | 5 | 2 | 20 | 11 | 9 | 17 | LDWLW |
-| 7 | Leeds | 11 | 4 | 5 | 2 | 14 | 9 | 5 | 17 | DDLWW |
-| 8 | Chelsea | 11 | 5 | 1 | 5 | 20 | 20 | 0 | 16 | WLWLL |
-| 9 | Everton | 11 | 4 | 4 | 3 | 12 | 14 | -2 | 16 | LLWWL |
-| 10 | Tottenham | 11 | 4 | 3 | 4 | 12 | 11 | 1 | 15 | WWWLW |
-| 11 | Hull | 11 | 3 | 5 | 3 | 13 | 11 | 2 | 14 | LDDLW |
-| 12 | Aston Villa | 11 | 3 | 5 | 3 | 14 | 17 | -3 | 14 | WWDDD |
-| 13 | Newcastle | 11 | 3 | 4 | 4 | 15 | 18 | -3 | 13 | LWLDD |
-| 14 | Coventry | 11 | 4 | 0 | 7 | 13 | 21 | -8 | 12 | LLWLW |
-| 15 | Fulham | 11 | 2 | 5 | 4 | 11 | 13 | -2 | 11 | WWDDD |
-| 16 | Ipswich | 11 | 3 | 2 | 6 | 15 | 22 | -7 | 11 | LDDLL |
-| 17 | Nott'm Forest | 11 | 2 | 3 | 6 | 9 | 15 | -6 | 9 | LDLWL |
-| 18 | Sunderland | 11 | 2 | 3 | 6 | 8 | 17 | -9 | 9 | LDLWD |
-| 19 | Man United | 11 | 1 | 5 | 5 | 14 | 23 | -9 | 8 | DLLDL |
-| 20 | Crystal Palace | 11 | 2 | 1 | 8 | 12 | 27 | -15 | 7 | LLLLL |
+| 1 | Arsenal | 12 | 9 | 2 | 1 | 19 | 9 | 10 | 29 | WWWDD |
+| 2 | Man City | 12 | 7 | 2 | 3 | 24 | 16 | 8 | 23 | LLLDD |
+| 3 | Brighton | 12 | 7 | 1 | 4 | 26 | 10 | 16 | 22 | LWWLL |
+| 4 | Liverpool | 12 | 6 | 4 | 2 | 19 | 11 | 8 | 22 | WLWWD |
+| 5 | Bournemouth | 12 | 6 | 3 | 3 | 20 | 15 | 5 | 21 | WWWWW |
+| 6 | Brentford | 12 | 5 | 5 | 2 | 24 | 11 | 13 | 20 | DWLWW |
+| 7 | Leeds | 12 | 5 | 5 | 2 | 17 | 9 | 8 | 20 | DLWWW |
+| 8 | Tottenham | 12 | 5 | 3 | 4 | 14 | 11 | 3 | 18 | WWLWW |
+| 9 | Hull | 12 | 4 | 5 | 3 | 16 | 13 | 3 | 17 | DDLWW |
+| 10 | Everton | 12 | 4 | 5 | 3 | 13 | 15 | -2 | 17 | LWWLD |
+| 11 | Chelsea | 12 | 5 | 1 | 6 | 22 | 23 | -1 | 16 | LWLLL |
+| 12 | Newcastle | 12 | 4 | 4 | 4 | 16 | 18 | -2 | 16 | WLDDW |
+| 13 | Aston Villa | 12 | 3 | 6 | 3 | 16 | 19 | -3 | 15 | WDDDD |
+| 14 | Nott'm Forest | 12 | 3 | 3 | 6 | 12 | 17 | -5 | 12 | DLWLW |
+| 15 | Ipswich | 12 | 3 | 3 | 6 | 17 | 24 | -7 | 12 | DDLLD |
+| 16 | Coventry | 12 | 4 | 0 | 8 | 13 | 24 | -11 | 12 | LWLWL |
+| 17 | Fulham | 12 | 2 | 5 | 5 | 12 | 15 | -3 | 11 | WDDDL |
+| 18 | Sunderland | 12 | 2 | 3 | 7 | 8 | 19 | -11 | 9 | DLWDL |
+| 19 | Man United | 12 | 1 | 5 | 6 | 14 | 27 | -13 | 8 | LLDLL |
+| 20 | Crystal Palace | 12 | 2 | 1 | 9 | 14 | 30 | -16 | 7 | LLLLL |
 
 ## Highlights
 
-* **Leaders:** Arsenal with 28 points
+* **Leaders:** Arsenal with 29 points
 * **Top scorer:** Erling Haaland (Man City), 10 goals
-* **Highest scoring team:** Brighton (26 goals, 2.36 per game)
-* **Best defence:** Arsenal (7 conceded)
-* **Best home record:** Arsenal (3.0 points per game at home)
+* **Highest scoring team:** Brighton (26 goals, 2.17 per game)
+* **Best defence:** Arsenal (9 conceded)
+* **Best home record:** Arsenal (2.67 points per game at home)
 * **Biggest win:** Coventry 0 - 5 Brighton (2026-09-13)
-* **Longest unbeaten run:** Aston Villa, 7 games (2026-09-19 to 2026-11-21)
+* **Longest unbeaten run:** Aston Villa, 8 games (2026-09-19 to 2026-11-28)
 * **Best current form:** Bournemouth (15 points from the last 5)
 
 ## Top scorers
@@ -57,7 +57,7 @@ Player goals come from the football-data.org API.
 
 ## My team: Arsenal
 
-1st place, 28 points from 11 games (W9 D1 L1), goal difference +10, last 5: WWWWD
+1st place, 29 points from 12 games (W9 D2 L1), goal difference +10, last 5: WWWDD
 
 ## Charts
 
