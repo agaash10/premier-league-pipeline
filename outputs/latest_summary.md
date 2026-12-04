@@ -1,6 +1,6 @@
 # Premier League 2026/27: latest summary
 
-Data up to **2026-12-02** (129 matches played). Generated automatically by the pipeline. The table is calculated from the match results.
+Data up to **2026-12-03** (130 matches played). Generated automatically by the pipeline. The table is calculated from the match results.
 
 ## League table
 
@@ -13,16 +13,16 @@ Data up to **2026-12-02** (129 matches played). Generated automatically by the p
 | 5 | Bournemouth | 13 | 6 | 4 | 3 | 20 | 15 | 5 | 22 | WWWWD |
 | 6 | Brentford | 13 | 5 | 6 | 2 | 25 | 12 | 13 | 21 | WLWWD |
 | 7 | Leeds | 13 | 5 | 5 | 3 | 17 | 11 | 6 | 20 | LWWWL |
-| 8 | Chelsea | 13 | 6 | 1 | 6 | 24 | 24 | 0 | 19 | WLLLW |
-| 9 | Newcastle | 13 | 5 | 4 | 4 | 18 | 19 | -1 | 19 | LDDWW |
-| 10 | Hull | 13 | 4 | 6 | 3 | 17 | 14 | 3 | 18 | DLWWD |
-| 11 | Tottenham | 12 | 5 | 3 | 4 | 14 | 11 | 3 | 18 | WWLWW |
+| 8 | Tottenham | 13 | 5 | 4 | 4 | 15 | 12 | 3 | 19 | WLWWD |
+| 9 | Chelsea | 13 | 6 | 1 | 6 | 24 | 24 | 0 | 19 | WLLLW |
+| 10 | Newcastle | 13 | 5 | 4 | 4 | 18 | 19 | -1 | 19 | LDDWW |
+| 11 | Hull | 13 | 4 | 6 | 3 | 17 | 14 | 3 | 18 | DLWWD |
 | 12 | Aston Villa | 13 | 4 | 6 | 3 | 18 | 20 | -2 | 18 | DDDDW |
 | 13 | Everton | 13 | 4 | 5 | 4 | 14 | 17 | -3 | 17 | WWLDL |
 | 14 | Coventry | 13 | 5 | 0 | 8 | 15 | 24 | -9 | 15 | WLWLW |
 | 15 | Nott'm Forest | 13 | 3 | 4 | 6 | 13 | 18 | -5 | 13 | LWLWD |
-| 16 | Ipswich | 13 | 3 | 3 | 7 | 17 | 26 | -9 | 12 | DLLDL |
-| 17 | Fulham | 12 | 2 | 5 | 5 | 12 | 15 | -3 | 11 | WDDDL |
+| 16 | Fulham | 13 | 2 | 6 | 5 | 13 | 16 | -3 | 12 | DDDLD |
+| 17 | Ipswich | 13 | 3 | 3 | 7 | 17 | 26 | -9 | 12 | DLLDL |
 | 18 | Sunderland | 13 | 2 | 3 | 8 | 9 | 21 | -12 | 9 | LWDLL |
 | 19 | Man United | 13 | 1 | 5 | 7 | 15 | 29 | -14 | 8 | LDLLL |
 | 20 | Crystal Palace | 13 | 2 | 1 | 10 | 15 | 32 | -17 | 7 | LLLLL |
