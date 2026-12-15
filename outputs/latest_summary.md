@@ -1,42 +1,42 @@
 # Premier League 2026/27: latest summary
 
-Data up to **2026-12-06** (140 matches played). Generated automatically by the pipeline. The table is calculated from the match results.
+Data up to **2026-12-14** (150 matches played). Generated automatically by the pipeline. The table is calculated from the match results.
 
 ## League table
 
 | POS | TEAM | P | W | D | L | GF | GA | GD | PTS | FORM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Arsenal | 14 | 9 | 4 | 1 | 21 | 11 | 10 | 31 | WDDDD |
-| 2 | Man City | 14 | 8 | 3 | 3 | 27 | 17 | 10 | 27 | LDDWD |
-| 3 | Liverpool | 14 | 7 | 4 | 3 | 21 | 15 | 6 | 25 | WWDWL |
-| 4 | Brighton | 14 | 7 | 3 | 4 | 26 | 10 | 16 | 24 | WLLDD |
-| 5 | Leeds | 14 | 6 | 5 | 3 | 19 | 12 | 7 | 23 | WWWLW |
-| 6 | Brentford | 14 | 5 | 7 | 2 | 26 | 13 | 13 | 22 | LWWDD |
-| 7 | Chelsea | 14 | 7 | 1 | 6 | 27 | 24 | 3 | 22 | LLLWW |
-| 8 | Bournemouth | 14 | 6 | 4 | 4 | 20 | 17 | 3 | 22 | WWWDL |
-| 9 | Hull | 14 | 5 | 6 | 3 | 19 | 14 | 5 | 21 | LWWDW |
-| 10 | Tottenham | 14 | 5 | 5 | 4 | 16 | 13 | 3 | 20 | LWWDD |
-| 11 | Aston Villa | 14 | 4 | 7 | 3 | 21 | 23 | -2 | 19 | DDDWD |
-| 12 | Newcastle | 14 | 5 | 4 | 5 | 18 | 20 | -2 | 19 | DDWWL |
-| 13 | Everton | 14 | 4 | 6 | 4 | 16 | 19 | -3 | 18 | WLDLD |
-| 14 | Coventry | 14 | 5 | 0 | 9 | 16 | 27 | -11 | 15 | LWLWL |
-| 15 | Nott'm Forest | 14 | 3 | 5 | 6 | 13 | 18 | -5 | 14 | WLWDD |
-| 16 | Fulham | 14 | 2 | 7 | 5 | 15 | 18 | -3 | 13 | DDLDD |
-| 17 | Ipswich | 14 | 3 | 3 | 8 | 18 | 28 | -10 | 12 | LLDLL |
-| 18 | Sunderland | 14 | 3 | 3 | 8 | 10 | 21 | -11 | 12 | WDLLW |
-| 19 | Man United | 14 | 2 | 5 | 7 | 18 | 30 | -12 | 11 | DLLLW |
-| 20 | Crystal Palace | 14 | 2 | 2 | 10 | 18 | 35 | -17 | 8 | LLLLD |
+| 1 | Arsenal | 15 | 10 | 4 | 1 | 25 | 12 | 13 | 34 | DDDDW |
+| 2 | Man City | 15 | 8 | 4 | 3 | 30 | 20 | 10 | 28 | DDWDD |
+| 3 | Brighton | 15 | 8 | 3 | 4 | 28 | 11 | 17 | 27 | LLDDW |
+| 4 | Liverpool | 15 | 7 | 5 | 3 | 21 | 15 | 6 | 26 | WDWLD |
+| 5 | Brentford | 15 | 6 | 7 | 2 | 28 | 13 | 15 | 25 | WWDDW |
+| 6 | Hull | 15 | 6 | 6 | 3 | 21 | 14 | 7 | 24 | WWDWW |
+| 7 | Leeds | 15 | 6 | 6 | 3 | 19 | 12 | 7 | 24 | WWLWD |
+| 8 | Chelsea | 15 | 7 | 2 | 6 | 30 | 27 | 3 | 23 | LLWWD |
+| 9 | Aston Villa | 15 | 5 | 7 | 3 | 27 | 23 | 4 | 22 | DDWDW |
+| 10 | Newcastle | 15 | 6 | 4 | 5 | 21 | 20 | 1 | 22 | DWWLW |
+| 11 | Bournemouth | 15 | 6 | 4 | 5 | 21 | 21 | 0 | 22 | WWDLL |
+| 12 | Tottenham | 15 | 5 | 5 | 5 | 16 | 15 | 1 | 20 | WWDDL |
+| 13 | Everton | 15 | 4 | 6 | 5 | 17 | 21 | -4 | 18 | LDLDL |
+| 14 | Nott'm Forest | 15 | 3 | 6 | 6 | 15 | 20 | -5 | 15 | LWDDD |
+| 15 | Coventry | 15 | 5 | 0 | 10 | 16 | 33 | -17 | 15 | WLWLL |
+| 16 | Fulham | 15 | 2 | 7 | 6 | 15 | 20 | -5 | 13 | DLDDL |
+| 17 | Sunderland | 15 | 3 | 4 | 8 | 12 | 23 | -11 | 13 | DLLWD |
+| 18 | Ipswich | 15 | 3 | 3 | 9 | 18 | 31 | -13 | 12 | LDLLL |
+| 19 | Man United | 15 | 2 | 5 | 8 | 19 | 32 | -13 | 11 | LLLWL |
+| 20 | Crystal Palace | 15 | 3 | 2 | 10 | 20 | 36 | -16 | 11 | LLLDW |
 
 ## Highlights
 
-* **Leaders:** Arsenal with 31 points
+* **Leaders:** Arsenal with 34 points
 * **Top scorer:** Erling Haaland (Man City), 10 goals
-* **Highest scoring team:** Chelsea (27 goals, 1.93 per game)
-* **Best defence:** Brighton (10 conceded)
-* **Best home record:** Arsenal (2.67 points per game at home)
-* **Biggest win:** Coventry 0 - 5 Brighton (2026-09-13)
-* **Longest unbeaten run:** Aston Villa, 10 games (2026-09-19 to 2026-12-05)
-* **Best current form:** Leeds (12 points from the last 5)
+* **Highest scoring team:** Chelsea (30 goals, 2.0 per game)
+* **Best defence:** Brighton (11 conceded)
+* **Best home record:** Arsenal (2.71 points per game at home)
+* **Biggest win:** Coventry 0 - 6 Aston Villa (2026-12-13)
+* **Longest unbeaten run:** Aston Villa, 11 games (2026-09-19 to 2026-12-13)
+* **Best current form:** Hull (13 points from the last 5)
 
 ## Top scorers
 
@@ -57,7 +57,7 @@ Player goals come from the football-data.org API.
 
 ## My team: Arsenal
 
-1st place, 31 points from 14 games (W9 D4 L1), goal difference +10, last 5: WDDDD
+1st place, 34 points from 15 games (W10 D4 L1), goal difference +13, last 5: DDDDW
 
 ## Charts
 
