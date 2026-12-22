@@ -1,42 +1,42 @@
 # Premier League 2026/27: latest summary
 
-Data up to **2026-12-14** (150 matches played). Generated automatically by the pipeline. The table is calculated from the match results.
+Data up to **2026-12-21** (160 matches played). Generated automatically by the pipeline. The table is calculated from the match results.
 
 ## League table
 
 | POS | TEAM | P | W | D | L | GF | GA | GD | PTS | FORM |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Arsenal | 15 | 10 | 4 | 1 | 25 | 12 | 13 | 34 | DDDDW |
-| 2 | Man City | 15 | 8 | 4 | 3 | 30 | 20 | 10 | 28 | DDWDD |
-| 3 | Brighton | 15 | 8 | 3 | 4 | 28 | 11 | 17 | 27 | LLDDW |
-| 4 | Liverpool | 15 | 7 | 5 | 3 | 21 | 15 | 6 | 26 | WDWLD |
-| 5 | Brentford | 15 | 6 | 7 | 2 | 28 | 13 | 15 | 25 | WWDDW |
-| 6 | Hull | 15 | 6 | 6 | 3 | 21 | 14 | 7 | 24 | WWDWW |
-| 7 | Leeds | 15 | 6 | 6 | 3 | 19 | 12 | 7 | 24 | WWLWD |
-| 8 | Chelsea | 15 | 7 | 2 | 6 | 30 | 27 | 3 | 23 | LLWWD |
-| 9 | Aston Villa | 15 | 5 | 7 | 3 | 27 | 23 | 4 | 22 | DDWDW |
-| 10 | Newcastle | 15 | 6 | 4 | 5 | 21 | 20 | 1 | 22 | DWWLW |
-| 11 | Bournemouth | 15 | 6 | 4 | 5 | 21 | 21 | 0 | 22 | WWDLL |
-| 12 | Tottenham | 15 | 5 | 5 | 5 | 16 | 15 | 1 | 20 | WWDDL |
-| 13 | Everton | 15 | 4 | 6 | 5 | 17 | 21 | -4 | 18 | LDLDL |
-| 14 | Nott'm Forest | 15 | 3 | 6 | 6 | 15 | 20 | -5 | 15 | LWDDD |
-| 15 | Coventry | 15 | 5 | 0 | 10 | 16 | 33 | -17 | 15 | WLWLL |
-| 16 | Fulham | 15 | 2 | 7 | 6 | 15 | 20 | -5 | 13 | DLDDL |
-| 17 | Sunderland | 15 | 3 | 4 | 8 | 12 | 23 | -11 | 13 | DLLWD |
-| 18 | Ipswich | 15 | 3 | 3 | 9 | 18 | 31 | -13 | 12 | LDLLL |
-| 19 | Man United | 15 | 2 | 5 | 8 | 19 | 32 | -13 | 11 | LLLWL |
-| 20 | Crystal Palace | 15 | 3 | 2 | 10 | 20 | 36 | -16 | 11 | LLLDW |
+| 1 | Arsenal | 16 | 11 | 4 | 1 | 28 | 14 | 14 | 37 | DDDWW |
+| 2 | Man City | 16 | 9 | 4 | 3 | 32 | 21 | 11 | 31 | DWDDW |
+| 3 | Brighton | 16 | 9 | 3 | 4 | 32 | 11 | 21 | 30 | LDDWW |
+| 4 | Liverpool | 16 | 8 | 5 | 3 | 23 | 16 | 7 | 29 | DWLDW |
+| 5 | Leeds | 16 | 7 | 6 | 3 | 22 | 12 | 10 | 27 | WLWDW |
+| 6 | Brentford | 16 | 6 | 7 | 3 | 29 | 17 | 12 | 25 | WDDWL |
+| 7 | Aston Villa | 16 | 6 | 7 | 3 | 29 | 23 | 6 | 25 | DWDWW |
+| 8 | Newcastle | 16 | 7 | 4 | 5 | 25 | 21 | 4 | 25 | WWLWW |
+| 9 | Hull | 16 | 6 | 6 | 4 | 22 | 16 | 6 | 24 | WDWWL |
+| 10 | Chelsea | 16 | 7 | 2 | 7 | 30 | 29 | 1 | 23 | LWWDL |
+| 11 | Bournemouth | 16 | 6 | 5 | 5 | 22 | 22 | 0 | 23 | WDLLD |
+| 12 | Tottenham | 16 | 5 | 5 | 6 | 17 | 17 | 0 | 20 | WDDLL |
+| 13 | Nott'm Forest | 16 | 4 | 6 | 6 | 17 | 21 | -4 | 18 | WDDDW |
+| 14 | Everton | 16 | 4 | 6 | 6 | 18 | 23 | -5 | 18 | DLDLL |
+| 15 | Coventry | 16 | 5 | 1 | 10 | 17 | 34 | -17 | 16 | LWLLD |
+| 16 | Sunderland | 16 | 3 | 5 | 8 | 14 | 25 | -11 | 14 | LLWDD |
+| 17 | Fulham | 16 | 2 | 7 | 7 | 15 | 23 | -8 | 13 | LDDLL |
+| 18 | Crystal Palace | 16 | 3 | 3 | 10 | 22 | 38 | -16 | 12 | LLDWD |
+| 19 | Ipswich | 16 | 3 | 3 | 10 | 18 | 35 | -17 | 12 | DLLLL |
+| 20 | Man United | 16 | 2 | 5 | 9 | 21 | 35 | -14 | 11 | LLWLL |
 
 ## Highlights
 
-* **Leaders:** Arsenal with 34 points
+* **Leaders:** Arsenal with 37 points
 * **Top scorer:** Erling Haaland (Man City), 10 goals
-* **Highest scoring team:** Chelsea (30 goals, 2.0 per game)
+* **Highest scoring team:** Brighton (32 goals, 2.0 per game)
 * **Best defence:** Brighton (11 conceded)
-* **Best home record:** Arsenal (2.71 points per game at home)
+* **Best home record:** Arsenal (2.75 points per game at home)
 * **Biggest win:** Coventry 0 - 6 Aston Villa (2026-12-13)
-* **Longest unbeaten run:** Aston Villa, 11 games (2026-09-19 to 2026-12-13)
-* **Best current form:** Hull (13 points from the last 5)
+* **Longest unbeaten run:** Aston Villa, 12 games (2026-09-19 to 2026-12-21)
+* **Best current form:** Newcastle (12 points from the last 5)
 
 ## Top scorers
 
@@ -57,7 +57,7 @@ Player goals come from the football-data.org API.
 
 ## My team: Arsenal
 
-1st place, 34 points from 15 games (W10 D4 L1), goal difference +13, last 5: DDDDW
+1st place, 37 points from 16 games (W11 D4 L1), goal difference +14, last 5: DDDWW
 
 ## Charts
 
