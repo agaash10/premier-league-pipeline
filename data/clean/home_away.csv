@@ -1,21 +1,21 @@
 team,away_played,home_played,away_points,home_points,away_goals_for,home_goals_for,away_goals_against,home_goals_against
-Arsenal,9,8,16,22,10,19,8,7
-Aston Villa,8,9,15,13,18,13,12,11
-Bournemouth,8,9,10,13,12,10,16,7
-Brentford,8,9,11,15,12,17,8,9
-Brighton,9,8,14,19,15,21,8,3
-Chelsea,8,9,10,16,14,19,15,15
-Coventry,8,9,4,12,5,13,17,20
-Crystal Palace,9,8,6,7,11,12,21,18
-Everton,9,8,6,12,7,11,15,10
-Fulham,9,8,8,5,7,8,11,16
-Hull,8,9,10,15,10,13,10,7
-Ipswich,9,8,4,9,10,8,23,12
-Leeds,9,8,9,18,7,15,10,4
-Liverpool,8,9,15,15,12,12,9,8
-Man City,8,9,14,20,15,19,10,12
-Man United,9,8,3,11,8,15,19,16
-Newcastle,8,9,16,9,15,11,10,13
-Nott'm Forest,9,8,7,11,9,8,16,7
-Sunderland,9,8,8,9,10,6,15,10
-Tottenham,8,9,8,15,6,12,9,8
+Arsenal,10,8,19,22,12,19,9,7
+Aston Villa,8,10,15,13,18,15,12,16
+Bournemouth,9,9,13,13,14,10,16,7
+Brentford,9,9,14,15,15,17,9,9
+Brighton,10,8,15,19,16,21,9,3
+Chelsea,9,9,13,16,18,19,15,15
+Coventry,8,10,4,12,5,14,17,23
+Crystal Palace,9,9,6,7,11,12,21,20
+Everton,9,9,6,13,7,11,15,10
+Fulham,9,9,8,5,7,9,11,18
+Hull,8,10,10,15,10,13,10,12
+Ipswich,9,9,4,9,10,8,23,16
+Leeds,10,8,12,18,12,15,10,4
+Liverpool,9,9,18,15,17,12,11,8
+Man City,9,9,15,20,15,19,10,12
+Man United,9,9,3,14,8,17,19,16
+Newcastle,8,10,16,10,15,13,10,15
+Nott'm Forest,10,8,8,11,11,8,18,7
+Sunderland,10,8,8,9,10,6,17,10
+Tottenham,8,10,8,16,6,13,9,9
